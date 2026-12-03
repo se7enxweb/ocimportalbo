@@ -2,7 +2,8 @@
 <software>
 	<metadata>
 		<name>Albo Import</name>
-		<version>1.2.0</version>
+		<version>1.2.7</version>
+		<status>community</status>
 		<copyright>Copyright © 2010 Jerome Vieilledent - SQLi Agency</copyright>
 		<license>GNU General Public License v2.0</license>
 		<info_url>http://projects.ez.no/sqliimport</info_url>
